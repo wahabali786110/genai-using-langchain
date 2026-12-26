@@ -6,6 +6,6 @@ load_dotenv()
 
 model= ChatGroq(model='qwen/qwen3.8-27b')
 
-result=model.invoke('What is the capital of Pakistan?')
+result=model.invoke('what is Machine Learning tell in short?')
 
 print(result.content)
