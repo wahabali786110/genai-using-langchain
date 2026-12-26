@@ -16,7 +16,7 @@ documents=[
     "Traditional tea stalls, cricket matches, and evening bazaars are everyday parts of life across Pakistani towns.",
 ]
 
-query='tell me about Karakoram Highway'
+query='tell me about tea stalls'
 
 doc_emb=embedding.embed_documents(documents)
 query_emb=embedding.embed_query(query)
